@@ -1,0 +1,28 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.bak
+temp/
+
+# Backup files
+*~
+*.backup
+
+# OS files
+Thumbs.db
+Desktop.ini
+
